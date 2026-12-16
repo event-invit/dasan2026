@@ -114,6 +114,7 @@
   .sheet h3{font-family:'Gowun Batang',serif;font-size:19px;text-align:center;margin-bottom:22px}
   .field{margin-bottom:16px}
   .field label{display:block;font-size:14px;font-weight:500;color:#3a3f33;margin-bottom:7px}
+  .field label small{font-size:12.5px;font-weight:400;color:var(--sub)}
   .field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
   .field textarea{min-height:76px;resize:none}
   .seg{display:flex;gap:8px}
@@ -298,8 +299,8 @@ const PARALLAX = {
       </div>
     </div>
     <div class="field"><label for="fName">성함 *</label><input id="fName" name="name" required autocomplete="name" /></div>
-    <div class="field"><label for="fOrg">소속</label><input id="fOrg" name="org" /></div>
-    <div class="field"><label for="fPos">직위/직책</label><input id="fPos" name="position" autocomplete="organization-title" /></div>
+    <div class="field"><label for="fOrg">소속 <small>(학부모님은 학생의 학교명)</small></label><input id="fOrg" name="org" /></div>
+    <div class="field"><label for="fPos">직위/직책 <small>(학부모님은 학생의 학년·반·이름)</small></label><input id="fPos" name="position" autocomplete="organization-title" /></div>
     <div class="field"><label for="fTel">연락처</label><input id="fTel" name="tel" type="tel" inputmode="tel" autocomplete="tel" /></div>
     <div class="field" id="countField">
       <label>본인 포함 참석 인원</label>
